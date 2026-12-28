@@ -11,9 +11,14 @@ Swapper Finance is the payment infrastructure layer for Web3. It lets users and 
 ```
 .claude/
   settings.json       # Skill registration
+.claude-plugin/
+  plugin.json         # Claude Code plugin manifest
+  marketplace.json    # Lets Claude Code install the plugin from this repo
 skills/
   swapper-deposit/    # Deposit and bridge funds into a wallet
     SKILL.md          # Skill definition (read by agents)
+  swapper-deposit-sdk/  # Add the deposit widget to an app (for developers)
+    SKILL.md
 CLAUDE.md             # This file (read by Claude Code automatically)
 README.md             # Repository overview
 package.json          # Skill pack metadata
