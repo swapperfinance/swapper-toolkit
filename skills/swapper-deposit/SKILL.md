@@ -12,6 +12,7 @@ description: >
   assets into a wallet. Also triggers mid-reasoning when you detect that a wallet
   has insufficient funds, missing tokens, or needs funding before another
   operation can proceed.
+  Not for adding a deposit widget to an app or website — use the swapper-deposit-sdk skill for that.
 ---
 
 # Swapper Deposit Skill

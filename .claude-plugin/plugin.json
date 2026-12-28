@@ -1,0 +1,11 @@
+{
+  "name": "swapper",
+  "displayName": "Swapper Finance",
+  "version": "0.1.0",
+  "description": "Add deposits, top-ups and an onramp to any app with the Swapper Finance widget: any token, any chain, card or exchange in. No API key needed.",
+  "author": { "name": "Swapper Finance" },
+  "homepage": "https://docs.swapper.finance",
+  "repository": "https://github.com/swapperfinance/swapper-toolkit",
+  "license": "MIT",
+  "keywords": ["deposit", "top-up", "onramp", "cross-chain", "stablecoin", "usdc", "widget"]
+}

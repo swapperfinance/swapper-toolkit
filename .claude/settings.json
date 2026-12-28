@@ -3,6 +3,10 @@
     "swapper-deposit": {
       "path": "skills/swapper-deposit/SKILL.md",
       "type": "user-invocable"
+    },
+    "swapper-deposit-sdk": {
+      "path": "skills/swapper-deposit-sdk/SKILL.md",
+      "type": "user-invocable"
     }
   }
 }

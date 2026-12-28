@@ -33,7 +33,8 @@
   "claude-code": {
     "type": "skill-pack",
     "skills": [
-      "skills/swapper-deposit"
+      "skills/swapper-deposit",
+      "skills/swapper-deposit-sdk"
     ]
   },
   "files": [

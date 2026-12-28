@@ -1,0 +1,8 @@
+{
+  "name": "swapperfinance",
+  "owner": { "name": "Swapper Finance" },
+  "description": "Swapper Finance skills: add a deposit widget to your app, or let an agent fund a wallet.",
+  "plugins": [
+    { "name": "swapper", "source": "./" }
+  ]
+}

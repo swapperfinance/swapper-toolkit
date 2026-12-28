@@ -131,3 +131,12 @@ openSwapperModal({
 ## License
 
 [MIT](LICENSE)
+
+## Install in Claude Code
+
+```bash
+claude plugin marketplace add swapperfinance/swapper-toolkit
+claude plugin install swapper@swapperfinance
+```
+
+The plugin includes two skills: `swapper-deposit` (an agent funds a wallet with a deposit link) and `swapper-deposit-sdk` (add the deposit widget to your app).
