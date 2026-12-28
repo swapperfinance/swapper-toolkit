@@ -1,0 +1,12 @@
+{
+  "name": "swapperfinance",
+  "description": "Skills from Swapper Finance for crypto and card deposits.",
+  "owner": { "name": "Swapper Finance" },
+  "plugins": [
+    {
+      "name": "swapper",
+      "source": "./",
+      "description": "Add the Swapper deposit widget to an app, or let an agent fund a wallet with a deposit link."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "swapper",
+  "version": "0.1.0",
+  "description": "Swapper Finance deposits: add the deposit widget to an app, or let an agent fund a wallet with a deposit link.",
+  "author": { "name": "Swapper Finance" },
+  "homepage": "https://docs.swapper.finance",
+  "repository": "https://github.com/swapperfinance/swapper-toolkit",
+  "license": "MIT",
+  "keywords": ["deposit", "onramp", "cross-chain", "stablecoin", "widget", "web3"]
+}

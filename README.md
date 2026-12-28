@@ -16,6 +16,13 @@ Powered by [Chainlink CRE](https://chain.link/cre), [Chainlink CCIP](https://cha
 npx skills add swapperfinance/swapper-toolkit
 ```
 
+Or as a Claude Code plugin:
+
+```bash
+claude plugin marketplace add swapperfinance/swapper-toolkit
+claude plugin install swapper@swapperfinance
+```
+
 ## Available Skills
 
 ### `/swapper-deposit` — Direct Deposit
@@ -52,6 +59,12 @@ Swapper Deposit Skill:
 **Supported networks** include Ethereum, Base, Arbitrum, Optimism, Polygon, BNB Chain, Avalanche, HyperEVM, Monad, Solana, Bitcoin, Tron, Hypercore and more. Full list: https://swapper.finance/api/v1/chains
 
 Bitcoin and Tron work as payment sources: users can pay from them (crypto transfer via QR), but they can't be the deposit destination.
+
+### `/swapper-deposit-sdk` — Deposit Widget for Your App
+
+For developers: your coding agent adds the Swapper deposit widget to your web app. Covers React, Next.js and plain JavaScript, reusing a connected wallet, and tracking completed deposits.
+
+**Example:** "Add a deposit button to my Next.js app. Users should receive USDC on Base."
 
 ### `/swapper-trade` — Token Swap *(Coming Soon)*
 
