@@ -14,6 +14,7 @@ Swapper Finance is the payment infrastructure layer for Web3. It lets users and 
 .claude-plugin/
   plugin.json         # Claude Code plugin manifest
   marketplace.json    # Lets Claude Code install the plugin from this repo
+plugin.json           # Hermes Agent plugin manifest (Agent Plugins v1)
 skills/
   swapper-deposit/    # Deposit and bridge funds into a wallet
     SKILL.md          # Skill definition (read by agents)

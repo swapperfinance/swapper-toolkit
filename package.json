@@ -39,6 +39,7 @@
   },
   "files": [
     ".claude-plugin/",
+    "plugin.json",
     "skills/",
     "CLAUDE.md"
   ]
